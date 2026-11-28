@@ -1,0 +1,49 @@
+{
+  "title": "Urban Progress",
+  "description": "Urban Progress is a magazine of bold ideas to transform our cities.",
+  "base_url": "https://urban-progress.com",
+  "language": "en-CA",
+  "issues_newest_first": true,
+  "issues": [
+    {
+      "slug": "issue-1",
+      "date": "2023-03",
+      "articles": [
+        "on-the-elusive-entrancing-nature-of-cities",
+        "getting-out-of-our-own-way",
+        "the-high-cost-of-high-cost-housing",
+        "the-looming-neo-feudalism--and-how-we-can-avoid-it",
+        "time-to-get-serious-about-non-market-housing",
+        "the-curse-of-the-double-egress",
+        "cutting-corners-angular-planes-are-costing-us-homes",
+        "mind-the-gaps"
+      ]
+    },
+    {
+      "slug": "issue-2",
+      "date": "2025-03",
+      "articles": [
+        "unnatural-borders",
+        "a-grand-unified-theory-of-planning",
+        "q-a-alain-bertaud",
+        "planners-and-the-public-interest",
+        "hanging-on-for-dear-life",
+        "the-inevitability-of-life"
+      ]
+    },
+    {
+      "slug": "issue-3",
+      "date": "2026-06",
+      "join_split_paragraphs": true,
+      "articles": [
+        "what-middle-and-why-is-it-missing",
+        "the-case-for-building-small",
+        "stubborn-setbacks",
+        "design-matters",
+        "q-a-brian-potter",
+        "steal-this-modern-brick-and-beam",
+        "steal-this-courtyard-blocks"
+      ]
+    }
+  ]
+}
